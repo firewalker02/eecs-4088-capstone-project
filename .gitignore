@@ -1,0 +1,23 @@
+# Model weights and training checkpoints
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+**/checkpoint-*/
+**/averitec_deberta_results/
+**/final*_model/
+**/final_pipeline_averitec_model*/
+
+# Generated outputs and archives
+*.html
+*.zip
+**/*_analysis/
+
+# Research papers are not redistributed without checking their licenses.
+*.pdf
+
+# Local Python and notebook state
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
